@@ -1,0 +1,18 @@
+myproject/
+├── manage.py
+├── myproject/
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── ...
+├── client_apps/               ← App especial para gestionar tenants
+│   ├── models.py          ← Aquí va el modelo `Client` y `Domain`
+│   ├── admin.py
+│   └── ...
+├── public_app/            ← App que es visible en todos los tenants
+│   ├── models.py
+│   └── ...
+├── core/                  ← App que contiene la lógica común de negocio
+│   ├── models.py          ← Modelos como Producto, Pedido, Usuario, etc.
+│   └── ...
+└── requirements.txt
